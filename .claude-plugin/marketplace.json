@@ -1,0 +1,14 @@
+{
+  "name": "bhn-flow",
+  "description": "Скіли флоу задач для Claude Code",
+  "owner": {
+    "name": "bodich84"
+  },
+  "plugins": [
+    {
+      "name": "bhn-flow",
+      "source": "./",
+      "description": "Флоу задач: допит, план, реалізація, багатостороннє рев'ю, беклог і водій потоку"
+    }
+  ]
+}

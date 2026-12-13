@@ -1,0 +1,9 @@
+{
+  "name": "bhn-flow",
+  "version": "0.3.0",
+  "description": "Скіли флоу задач для Claude Code: допит, план, реалізація, багатостороннє рев'ю, беклог і водій потоку; за потреби працюють з дошкою задач через MCP-конектор",
+  "author": {
+    "name": "bodich84"
+  },
+  "repository": "https://github.com/bodich84/bhn-flow"
+}
