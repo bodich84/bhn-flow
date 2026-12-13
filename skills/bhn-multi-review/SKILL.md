@@ -11,7 +11,7 @@ description: Багатостороннє рев'ю зміни. Окремі р�
 
 **Мова:** чат — мовою користувача; ідентифікатори, шляхи, команди не перекладаються. Кути, формат знахідки, матриця «кути за типом змін», шаблон брифу й мутаційні перевірки — у допоміжному файлі [angles.md](angles.md) (прочитай його перед кроком 2).
 
-**Конектор дошки.** Якщо в сесії є інструменти конектора дошки (`mcp__board__…`), веди картку за [references/board-connector.md](../../references/board-connector.md) (викликає лише основний агент: `get_task` на старті, `set_stage` на `checks` → `review` → `fix`, `record_result` з `result: done` чи `blocked`); без нього працюй без дошки.
+**Конектор дошки.** Якщо в сесії є інструменти конектора дошки (`mcp__board__…`), веди картку за [references/board-connector.md](../../references/board-connector.md) (викликає лише основний агент: `get_task` на старті, `set_stage` на `checks` → `review` → `fix`, `record_result` з `result: done` чи `blocked`); без нього працюй без дошки. Питання користувачу в чаті став карткою з варіантами (у Claude Code — `AskUserQuestion`); `questions` у `record_result` — лише коли сесія фонова чи без розмови з користувачем. `result: blocked` — лише з питаннями в `questions`; примітку чи «перенесено в X» без зміни статусу пиши `result: note`. Дія зі списку `waiting` — не картка: виконавши її, виклич `close_item`; задачу без картки спершу створи через `create_task`, тоді `record_result`.
 
 ## Жорсткі правила
 

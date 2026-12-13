@@ -11,7 +11,7 @@ description: Реалізує задачу за готовим планом аб
 
 **Мова:** чат — мовою користувача; коментарі в коді й повідомлення комітів — мовою, яку задає проєкт. Ідентифікатори, шляхи, команди не перекладаються.
 
-**Конектор дошки.** Якщо в сесії є інструменти конектора дошки (`mcp__board__…`), веди картку за [references/board-connector.md](../../references/board-connector.md) (на старті `get_task`, перехід `impl` → `checks` з `column: review`, завершення `record_result` з `result: review` чи `blocked`); без нього працюй без дошки.
+**Конектор дошки.** Якщо в сесії є інструменти конектора дошки (`mcp__board__…`), веди картку за [references/board-connector.md](../../references/board-connector.md) (на старті `get_task`, перехід `impl` → `checks` з `column: review`, завершення `record_result` з `result: review` чи `blocked`); без нього працюй без дошки. Питання користувачу в чаті став карткою з варіантами (у Claude Code — `AskUserQuestion`); `questions` у `record_result` — лише коли сесія фонова чи без розмови з користувачем. `result: blocked` — лише з питаннями в `questions`; примітку чи «перенесено в X» без зміни статусу пиши `result: note`. Дія зі списку `waiting` — не картка: виконавши її, виклич `close_item`; задачу без картки спершу створи через `create_task`, тоді `record_result`.
 
 ## Жорсткі правила
 
